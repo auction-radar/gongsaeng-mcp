@@ -1,0 +1,10 @@
+{
+  "name": "gongsaeng",
+  "version": "1.0.0",
+  "mcpServers": {
+    "gongsaeng": {
+      "type": "http",
+      "url": "https://kgong.kr/mcp"
+    }
+  }
+}
